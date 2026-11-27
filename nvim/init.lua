@@ -1,5 +1,5 @@
 vim.opt.shortmess:append("I")
-vim.opt.fillchars = { vert = " " }
+vim.opt.fillchars = { vert = " ", eob = " " }
 vim.opt.number = true
 vim.opt.laststatus = 3
 
