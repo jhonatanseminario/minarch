@@ -4227,7 +4227,8 @@ showhide(Client *c)
 		#endif // RENAMED_SCRATCHPADS_AUTO_HIDE_PATCH
 		/* hide clients bottom up */
 		showhide(c->snext);
-		XMoveWindow(dpy, c->win, WIDTH(c) * -2, c->y);
+		// XMoveWindow(dpy, c->win, WIDTH(c) * -2, c->y);
+		XMoveWindow(dpy, c->win, c->tags < c->mon->tagset[c->mon->seltags] ? c->x - sw : c->x + sw, c->y);
 	}
 }
 
